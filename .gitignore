@@ -8,3 +8,4 @@ book/src
 .venv
 command_*
 .env
+*.swp
